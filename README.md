@@ -15,4 +15,4 @@ Web development internship work, organized by day.
 
 - Semantic HTML, Flexbox, CSS Grid, Git basics
 - JavaScript ES6+ (let/const, arrow functions, array methods, promises, async/await)
-- React fundamentals (JSX, props, useState, useEffect, conditional rendering)
+- React fundamentals (JSX, props, useState, useEffect, conditional rendering)"# internship_week1" 
