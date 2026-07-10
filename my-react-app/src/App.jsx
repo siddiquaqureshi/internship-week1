@@ -3,7 +3,7 @@ import Card from './components/Card';
 import Profile from './components/Profile';
 import Counter from './components/Counter';
 import Clock from './components/Clock';
-import JsxPractice from './practice/JsxPractice';
+/*import JsxPractice from './practice/JsxPractice';*/
 
 function App() 
 {
@@ -21,7 +21,7 @@ function App()
       <Profile name="Charlie" role="Product Manager" bio="Let's sync up on this tomorrow." />
       <Counter />
       <Clock />
-        <JsxPractice/>
+      {/* <JsxPractice/> */}
      </div>
    
   );
